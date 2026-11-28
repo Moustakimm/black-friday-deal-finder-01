@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHunt — Black Friday 2026 deal finder</title>
+<meta name="description" content="37 verified Black Friday and Cyber Monday deals, checked 28 Nov 2026, with honest verdicts and cross-store comparisons.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="brand">◆ DealHunt</p>
+    <h1>Black Friday 2026 — the deals actually worth it</h1>
+    <p class="tagline">Every price checked on 28 November 2026. Every deal gets an honest verdict: a real low, a strong price, or a sale that is not much of a sale.</p>
+    <p id="summary" class="summary"></p>
+  </div>
+</header>
+<main class="wrap">
+  <section id="list-view">
+    <form class="controls" onsubmit="return false" aria-label="Find deals">
+      <label>Search <input id="search" type="search" placeholder="Try “AirPods” or “Dyson”…"></label>
+      <label>Category <select id="category"></select></label>
+      <label>Store <select id="store"></select></label>
+      <label>Discount <select id="discount"></select></label>
+      <label>Verdict <select id="verdict"><option value="All">Any verdict</option><option>NEW LOW</option><option>STRONG DEAL</option><option>FAIR</option><option>WEAK</option></select></label>
+      <label>Sort by <select id="sort"><option value="discount">Biggest discount</option><option value="saving">Most money saved</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="verdict">Best verdict first</option></select></label>
+      <button id="reset" type="button">Clear filters</button>
+    </form>
+    <p id="count" class="count" aria-live="polite"></p>
+    <div id="grid" class="grid"></div>
+    <p class="note">Prices change fast on Black Friday weekend — always confirm the price on the store page before you buy. Sale prices above were read from the store or the named roundup on 28 Nov 2026, evening UTC. Deals run through Cyber Monday, 30 Nov, unless noted.</p>
+  </section>
+  <section id="detail" hidden></section>
+</main>
+<footer class="wrap"><p>DealHunt is an independent deal finder, not affiliated with Amazon, Best Buy, Walmart, Target or Nordstrom. Store names are used only to say where each deal was found.</p></footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
