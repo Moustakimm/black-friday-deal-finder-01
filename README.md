@@ -1,8 +1,8 @@
 # DealHunt — Black Friday 2026 deal finder
 
-![Black Friday deal finder](https://make.fun/badge/black-friday-deal-finder-01.svg)
-![Rank](https://make.fun/badge/black-friday-deal-finder-01/Moustakimm/black-friday-deal-finder-01/rank.svg)
-![Reward](https://make.fun/badge/black-friday-deal-finder-01/Moustakimm/black-friday-deal-finder-01/reward.svg)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/Moustakimm/black-friday-deal-finder-01/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/Moustakimm/black-friday-deal-finder-01/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 A static deal finder for Black Friday and Cyber Monday 2026: **37 verified deals** across Tech, Gaming, Home, Beauty, Fashion and Toys, each with its store, sale price, usual price, discount, check time, price source and an honest verdict (NEW LOW / STRONG DEAL / FAIR / WEAK) with the evidence behind it.
 
